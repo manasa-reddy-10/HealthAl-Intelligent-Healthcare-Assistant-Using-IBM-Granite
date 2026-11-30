@@ -3,6 +3,9 @@ HealthAI is an innovative platform that uses Generative AI to provide intelligen
 Team ID:LTVIP2025TMID33219 Team Members :Guttula Kavya Sri,Gedi Sireesha,Kasireddy Manasa,Koduru Sravanthi,Kotaru Vyshnavi.
 
 
-
 #project DEMO
 https://drive.google.com/file/d/1S2AJXoStCccFk--RweTnwFI5OnPomjFe/view?usp=drivesdk
+
+
+#project DOCUMENTS
+https://drive.google.com/drive/folders/1SmOTcvUeXTBrrppwTZbrNf6yPVXQH-jU
